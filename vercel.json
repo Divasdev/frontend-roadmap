@@ -1,0 +1,6 @@
+{
+  "name": "frontend-roadmap",
+  "rewrites": [
+    { "source": "/", "destination": "/roadmap.html" }
+  ]
+}
